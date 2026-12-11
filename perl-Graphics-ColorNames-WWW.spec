@@ -7,17 +7,18 @@
 Summary:	WWW color names and equivalent RGB values
 Summary(pl.UTF-8):	Nazwy kolorów WWW i ich wartości RGB
 Name:		perl-Graphics-ColorNames-WWW
-Version:	1.13
-Release:	2
+Version:	1.14
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/Graphics/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	c518859fd8797927481e2318bff362e0
+# Source0-md5:	8ae512b9afc2f2465f76955b237c5a8d
 URL:		http://search.cpan.org/dist/Graphics-ColorNames-WWW/
 BuildRequires:	perl-Graphics-ColorNames
 BuildRequires:	perl-Module-Load
 BuildRequires:	perl-devel >= 1:5.8.0
+BuildRequires:	perl-Test-NoWarnings
 BuildRequires:	rpm-perlprov >= 4.1-13
 BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
